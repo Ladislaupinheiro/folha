@@ -2,6 +2,7 @@
 
 Gestão de tempo em papel: **Prioritizar** (3 coisas por dia), **Planear** (a semana) e **Proteger** (blocos fixos de tempo).
 HTML, CSS e JavaScript vanilla, sem dependências nem build. Dados guardados no `localStorage` do navegador.
+Cada tarefa, objetivo e bloco pode ter uma categoria: Família, Trabalho, Educação, Amigos, Espiritualidade, Lazer ou Saúde. Em Planear, o "Equilíbrio da semana" mostra quanto cada uma recebeu.
 
 ## Estrutura
 - `index.html`: página
