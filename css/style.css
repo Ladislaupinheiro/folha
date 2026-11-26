@@ -1,0 +1,37 @@
+:root{--desk:#dfe3e8;--paper:#f8f9fb;--line:#c3d3e6;--margin:#e29a9a;--ink:#1d3b8f;--mute:#6b7a99;--hl:#ffe46b;--ln:2.4rem;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--desk:#12151b;--paper:#1b2130;--line:#2c3750;--margin:#7a4448;--ink:#b8cbff;--mute:#8492b5;--hl:#6a5c14}}
+:root[data-theme="dark"]{--desk:#12151b;--paper:#1b2130;--line:#2c3750;--margin:#7a4448;--ink:#b8cbff;--mute:#8492b5;--hl:#6a5c14}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--desk);color:var(--ink);font:1.2rem/var(--ln) "Patrick Hand","Segoe Print","Bradley Hand",cursive;padding:.6rem .5rem calc(5.5rem + env(safe-area-inset-bottom,0px))}
+button{font:inherit;color:inherit;cursor:pointer}
+.sheet{position:relative;max-width:34rem;min-height:70vh;margin:0 auto;padding:var(--ln) 1rem var(--ln) 3.4rem;background-color:var(--paper);background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(var(--ln) - 1px),var(--line) calc(var(--ln) - 1px),var(--line) var(--ln));border-radius:2px;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.sheet::before{content:"";position:absolute;left:2.6rem;top:0;bottom:0;width:2px;background:var(--margin)}
+h1{margin:0;height:calc(var(--ln)*2);font-size:1.7rem;font-weight:400;line-height:var(--ln)}
+h2{margin:0;height:var(--ln);font-size:1.25rem;font-weight:400;line-height:var(--ln);text-decoration:underline;text-decoration-color:var(--hl);text-decoration-thickness:.55rem;text-underline-offset:-.3rem;text-decoration-skip-ink:none}
+.hint{margin:0;color:var(--mute);font-size:1.05rem;line-height:var(--ln)}
+.row{position:relative;display:flex;align-items:center;gap:.6rem;height:var(--ln)}
+.row input{flex:1;min-width:0;height:var(--ln);border:0;background:none;color:inherit;font:inherit;padding:.3rem 0 0;border-radius:0}
+.row input:focus-visible,textarea:focus-visible{outline:2px solid var(--ink);outline-offset:-2px;background:color-mix(in srgb,var(--hl) 30%,transparent)}
+::placeholder{color:var(--mute);opacity:.8}
+.chk{position:absolute;left:-2.8rem;width:1.4rem;height:1.4rem;padding:0;border:2px solid var(--ink);border-radius:50%;background:none;color:var(--ink);font-size:1rem;line-height:1;display:grid;place-items:center}
+.chk::after{content:"";position:absolute;inset:-.6rem}
+.done input{text-decoration:line-through;color:var(--mute)}
+.x{border:0;background:none;color:var(--mute);font-size:1.5rem;width:2.2rem;height:var(--ln);padding:0}
+.hl{background:linear-gradient(transparent 55%,var(--hl) 55%);padding:0 .2rem}
+.nav{display:flex;justify-content:space-between;align-items:center;height:var(--ln)}
+.nav button{border:0;background:none;font-size:1.5rem;min-width:2.5rem;height:var(--ln);padding:0}
+.nav .lnk,.lnk{font-size:1.1rem;text-decoration:underline;color:var(--ink);border:0;background:none;padding:0 .4rem}
+.dayrow{width:100%;border:0;background:none;text-align:left;padding:.3rem 0 0}
+.dn{width:4.2rem;flex:none;color:var(--mute)}
+.pv{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chips{display:flex;gap:.3rem;align-items:center;height:var(--ln)}
+.chip{height:1.7rem;padding:0 .5rem;border:1.5px solid var(--ink);border-radius:1rem;background:none;color:var(--ink);font-size:1rem;line-height:1}
+.chip.on{background:var(--hl)}
+.tm input[type=time]{flex:none;width:6.4rem;font-size:1rem}
+.go{margin-left:auto;height:1.9rem;padding:0 .8rem;border:1.5px solid var(--ink);border-radius:.5rem;background:var(--hl);color:var(--ink)}
+.sub{color:var(--mute);font-size:1.05rem}
+textarea{display:block;width:100%;height:calc(var(--ln)*4);border:0;background:none;color:inherit;font:inherit;font-size:.9rem;line-height:var(--ln);padding:0;resize:none;word-break:break-all}
+.tabs{position:fixed;left:0;right:0;bottom:0;display:flex;gap:.4rem;justify-content:center;padding:.5rem .5rem calc(.5rem + env(safe-area-inset-bottom,0px));background:var(--desk)}
+.tabs button{flex:1;max-width:11rem;height:2.7rem;border:0;border-radius:.5rem;background:var(--paper);color:var(--ink);font-size:1.15rem;box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.tabs button.on{background:var(--hl)}
